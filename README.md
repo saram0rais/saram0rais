@@ -10,8 +10,8 @@
   <samp>
       <br>
       Hi there! I'm <b>Sara Morais</b>
+      <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=9E3CCA&width=435&lines=I+am+a+technology+enthusiast" alt="Typing SVG" /></a>
   </samp>
-  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=9E3CCA&width=435&lines=I+am+a+technology+enthusiast" alt="Typing SVG" /></a>
 </div>
 
 ---
@@ -71,14 +71,12 @@ I have a strong interest in both back-end and front-end development, and I enjoy
   <img src="https://github-readme-stats.vercel.app/api?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&locale=en&username=saram0rais&title_color=FF63DA&icon_color=AB62FE&text_color=FFFFFF&bg_color=291B3D&border_color=291B3D" height="150" alt="stats graph" />
 
   <img src="https://github-readme-stats.vercel.app/api/top-langs?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&username=saram0rais&title_color=FF63DA&text_color=FFFFFF&bg_color=291B3D&border_color=291B3D" height="150" alt="languages graph" />
-</div>
-
 [![](https://raw.githubusercontent.com/saram0rais/saram0rais/main/profile-summary-card-output/jolly/0-profile-details.svg)](https://github.com/saram0rais/github-profile-summary-cards)
 [![](https://raw.githubusercontent.com/saram0rais/saram0rais/main/profile-summary-card-output/jolly/1-repos-per-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 [![](https://raw.githubusercontent.com/saram0rais/saram0rais/main/profile-summary-card-output/jolly/2-most-commit-language.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 [![](https://raw.githubusercontent.com/saram0rais/saram0rais/main/profile-summary-card-output/jolly/3-stats.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
 [![](https://raw.githubusercontent.com/saram0rais/saram0rais/main/profile-summary-card-output/jolly/4-productive-time.svg)](https://github.com/vn7n24fzkq/github-profile-summary-cards)
-
+</div>
 ---
 
 <div align="center">
