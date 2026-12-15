@@ -67,15 +67,6 @@ I have a strong interest in both back-end and front-end development, and I enjoy
   <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img width="98%" src="https://raw.githubusercontent.com/saram0rais/saram0rais/main/profile-summary-card-output/jolly/0-profile-details.svg" alt="Profile details" /></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img width="49%" src="https://raw.githubusercontent.com/saram0rais/saram0rais/main/profile-summary-card-output/jolly/1-repos-per-language.svg" alt="Repos per language" /></a>
-  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img width="49%" src="https://raw.githubusercontent.com/saram0rais/saram0rais/main/profile-summary-card-output/jolly/2-most-commit-language.svg" alt="Most commit language" /></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img width="49%" src="https://raw.githubusercontent.com/saram0rais/saram0rais/main/profile-summary-card-output/jolly/3-stats.svg" alt="Stats" /></a>
-  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img width="49%" src="https://raw.githubusercontent.com/saram0rais/saram0rais/main/profile-summary-card-output/jolly/4-productive-time.svg" alt="Productive time" /></a>
-</p>
 
 ---
 
