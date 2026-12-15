@@ -63,11 +63,6 @@ I have a strong interest in both back-end and front-end development, and I enjoy
   <img src="https://github-readme-stats.vercel.app/api/top-langs?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&username=saram0rais&title_color=FF63DA&text_color=FFFFFF&bg_color=291B3D&border_color=291B3D" height="165" alt="languages graph" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards"><img width="98%" src="https://raw.githubusercontent.com/saram0rais/saram0rais/main/profile-summary-card-output/jolly/0-profile-details.svg" alt="Profile details" /></a>
-</p>
-
-
 ---
 
 <h3 align="center"><samp>Contact me</samp></h3>
